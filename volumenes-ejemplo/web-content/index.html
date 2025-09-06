@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐳 Demo Volúmenes Docker</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            color: white; 
+            margin: 0; 
+            padding: 40px; 
+            min-height: 100vh;
+        }
+        .container { 
+            max-width: 800px; 
+            margin: 0 auto; 
+            background: rgba(255,255,255,0.1); 
+            padding: 30px; 
+            border-radius: 15px; 
+            backdrop-filter: blur(10px);
+        }
+        h1 { text-align: center; margin-bottom: 30px; }
+        .info-box { 
+            background: rgba(255,255,255,0.2); 
+            padding: 20px; 
+            border-radius: 10px; 
+            margin: 20px 0; 
+            border-left: 5px solid #fff;
+        }
+        code { 
+            background: rgba(0,0,0,0.3); 
+            padding: 5px 10px; 
+            border-radius: 5px; 
+            font-family: 'Courier New', monospace;
+        }
+        .success { border-left-color: #4CAF50; }
+        .demo { text-align: center; margin: 30px 0; }
+        .timestamp { font-size: 0.9em; opacity: 0.8; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐳 ¡Volúmenes Docker - DEMOSTRACIÓN COMPLETADA! ✅</h1>
+        
+        <div class="info-box success">
+            <h3>🔄 ¡DEMOSTRACIÓN DE SINCRONIZACIÓN EN TIEMPO REAL!</h3>
+            <p>Este archivo HTML está servido desde el <strong>directorio local</strong> usando volúmenes Docker.</p>
+            <p><strong>⏰ Última modificación:</strong> <span style="background: #4CAF50; padding: 3px 8px; border-radius: 3px; animation: blink 2s infinite;">2025-09-06 10:33 AM - ✅ DEMO COMPLETADA</span></p>
+            <style>@keyframes blink { 0%, 50% { opacity: 1; } 25%, 75% { opacity: 0.5; } }</style>
+        </div>
+        
+        <div class="info-box">
+            <h3>📁 Ubicación de archivos:</h3>
+            <ul>
+                <li><strong>Host:</strong> <code>./web-content/index.html</code></li>
+                <li><strong>Contenedor:</strong> <code>/usr/share/nginx/html/index.html</code></li>
+            </ul>
+        </div>
+        
+        <div class="info-box">
+            <h3>🔄 Comando utilizado:</h3>
+            <code>docker run -d -p 9000:80 -v "${PWD}/web-content:/usr/share/nginx/html" --name nginx-volumes nginx:alpine</code>
+        </div>
+        
+        <div class="info-box">
+            <h3>💡 Características de los volúmenes:</h3>
+            <ul>
+                <li>✅ <strong>Persistencia:</strong> Los archivos no se pierden al eliminar el contenedor</li>
+                <li>✅ <strong>Edición en vivo:</strong> Modifica este HTML y recarga para ver cambios</li>
+                <li>✅ <strong>Compartir datos:</strong> Fácil intercambio entre host y contenedor</li>
+                <li>✅ <strong>Backup automático:</strong> Los datos están en tu sistema local</li>
+            </ul>
+        </div>
+        
+        <div class="demo">
+            <h3>🎯 DEMOSTRACIÓN EN VIVO:</h3>
+            <div style="background: rgba(255,215,0,0.2); padding: 15px; border-radius: 8px; border: 2px dashed #FFD700;">
+                <h4>🎆 CONTADOR DE MODIFICACIONES: 3 - ¡FINAL!</h4>
+                <p><strong>Estado:</strong> <span style="color: #4CAF50; font-weight: bold;">🎉 DEMOSTRACIÓN COMPLETADA CON ÉXITO</span></p>
+                <p><strong>Acción:</strong> Tres modificaciones consecutivas realizadas</p>
+                <p><strong>Resultado:</strong> 💯 SINCRONIZACIÓN PERFECTA EN TIEMPO REAL COMPUTACIÓN EN LA NUBE 10:50 AM</p>
+                <p><strong>⚡ Tiempo total:</strong> <span style="color: #4CAF50;">3 modificaciones en < 3 segundos</span></p>
+                <p style="border: 2px solid #4CAF50; padding: 10px; border-radius: 5px; margin-top: 10px;">
+                    <strong>🏆 CONCLUSIÓN:</strong> Los volúmenes Docker proporcionan sincronización instantánea y bidireccional entre el host y los contenedores.
+                </p>
+            </div>
+            <br>
+            <p><strong>🔥 SIGUIENTE PASO:</strong></p>
+            <p>1. Edita este archivo HTML desde PowerShell o tu editor</p>
+            <p>2. Incrementa el CONTADOR DE MODIFICACIONES</p>
+            <p>3. Recarga esta página → ¡Los cambios aparecen al instante!</p>
+        </div>
+        
+        <div class="timestamp">
+            <p>📅 Archivo generado: <span id="timestamp"></span></p>
+        </div>
+    </div>
+    
+    <script>
+        document.getElementById('timestamp').textContent = new Date().toLocaleString('es-ES');
+    </script>
+</body>
+</html>

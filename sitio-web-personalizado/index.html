@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web Personalizado - Docker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>🐳 Docker Web</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Acerca</a></li>
+                <li><a href="#docker">Docker</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Bienvenido a Mi Sitio Web en Docker</h1>
+                <p>Este es un sitio web personalizado ejecutándose en un contenedor Docker</p>
+                <div class="stats">
+                    <div class="stat">
+                        <h3>🚀</h3>
+                        <p>Rápido</p>
+                    </div>
+                    <div class="stat">
+                        <h3>🔒</h3>
+                        <p>Seguro</p>
+                    </div>
+                    <div class="stat">
+                        <h3>📦</h3>
+                        <p>Portable</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>Acerca de este Proyecto</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>🎯 Objetivo</h3>
+                        <p>Demostrar cómo crear y desplegar una imagen Docker personalizada con un sitio web.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🛠️ Tecnologías</h3>
+                        <p>HTML, CSS, JavaScript, Docker, Nginx</p>
+                    </div>
+                    <div class="card">
+                        <h3>📚 Aprendizaje</h3>
+                        <p>Práctica de contenedores Docker y despliegue en DockerHub</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="docker" class="section dark">
+            <div class="container">
+                <h2>Docker Information</h2>
+                <div class="docker-info">
+                    <div class="info-card">
+                        <h3>Container ID</h3>
+                        <p id="container-id">Loading...</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Hostname</h3>
+                        <p id="hostname">Loading...</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Timestamp</h3>
+                        <p id="timestamp">Loading...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contacto</h2>
+                <p>Este sitio web fue creado como parte de una práctica de Docker</p>
+                <div class="contact-info">
+                    <p>📧 Email: ejemplo@docker.com</p>
+                    <p>🐙 GitHub: usuario/docker-web</p>
+                    <p>🐳 DockerHub: usuario/sitio-web-personalizado</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Mi Sitio Web Personalizado - Ejecutándose en Docker</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

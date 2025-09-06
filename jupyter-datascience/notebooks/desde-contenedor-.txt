@@ -1,0 +1,2 @@
+# Creado desde Docker Container
+Este archivo demuestra sincronización inversa

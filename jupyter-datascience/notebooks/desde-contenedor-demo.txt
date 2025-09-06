@@ -1,0 +1,2 @@
+# Creado desde Docker Container - 09/06/2025 10:25:51
+Este archivo demuestra sincronización inversa

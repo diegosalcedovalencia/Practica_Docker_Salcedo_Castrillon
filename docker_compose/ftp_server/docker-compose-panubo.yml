@@ -1,0 +1,17 @@
+version: '3'
+
+services:
+  ftp:
+    image: panubo/vsftpd
+    ports:
+      - "21:21"
+      - "21100-21110:21100-21110"
+    volumes:
+      - /home/vagrant/ftp:/srv
+    environment:
+      - FTP_USER=ftpuser
+      - FTP_PASS=ftppass
+      - PASV_ADDRESS=192.168.100.3
+      - PASV_MIN_PORT=21100
+      - PASV_MAX_PORT=21110
+    restart: unless-stopped

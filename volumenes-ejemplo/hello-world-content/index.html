@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌍 Hello World - Docker Volúmenes</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(45deg, #FF6B6B, #4ECDC4, #45B7D1, #96CEB4);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 600px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            color: #2c3e50;
+            font-size: 3em;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        .demo-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border: 3px solid #fff;
+        }
+        .counter {
+            font-size: 2em;
+            font-weight: bold;
+            color: #e74c3c;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .timestamp {
+            background: #34495e;
+            color: #ecf0f1;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+        }
+        .status {
+            background: #27ae60;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+        pre {
+            background: #2c3e50;
+            color: #2ecc71;
+            padding: 15px;
+            border-radius: 10px;
+            overflow: auto;
+            text-align: left;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎆 Hello World - ¡SINCRONIZADO!</h1>
+        
+        <div class="demo-box" style="border: 5px solid #FFD700; animation: pulse 2s infinite;">
+            <h2>🚀 DEMOSTRACIÓN COMPLETADA</h2>
+            <div class="counter">MODIFICACIÓN: 3 - ¡FINAL!</div>
+            <div class="status" style="background: #FF5722;">🎉 SINCRONIZACIÓN PERFECTA</div>
+            <div style="background: rgba(255,255,255,0.2); padding: 10px; margin: 10px 0; border-radius: 5px;">
+                <strong>⚡ TIEMPO DE SYNC:</strong> < 1 segundo
+            </div>
+        </div>
+        <style>@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(255, 215, 0, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0); } }</style>
+        
+        <div class="timestamp">
+            📅 Creado: 2025-09-06 10:45 AM<br>
+            ⏰ Estado: ¡DEMO COMPLETADA! - 10:47 AM<br>
+            🎆 Volúmenes: 100% FUNCIONALES
+        </div>
+        
+        <div style="background: #f39c12; color: white; padding: 15px; border-radius: 10px; margin: 15px 0;">
+            <h3>📍 Ubicación del archivo:</h3>
+            <strong>Host:</strong> ./hello-world-content/index.html<br>
+            <strong>Contenedor:</strong> /usr/share/nginx/html/index.html
+        </div>
+        
+        <div style="background: #9b59b6; color: white; padding: 15px; border-radius: 10px;">
+            <h3>🎯 Instrucciones:</h3>
+            <p>1. Edita este archivo desde Windows</p>
+            <p>2. Incrementa el número de MODIFICACIÓN</p>
+            <p>3. Recarga la página</p>
+            <p>4. ¡Los cambios aparecen instantáneamente!</p>
+        </div>
+        
+        <pre>
+🐳 Docker Hello World
+━━━━━━━━━━━━━━━━━━━━━━
+Container: hello-world-volumes
+Port: 8091
+Volume: Bind Mount Activo
+Status: ✅ FUNCIONANDO
+        </pre>
+    </div>
+    
+    <script>
+        // Animación simple para demostrar que la página está viva
+        setInterval(function() {
+            document.querySelector('.counter').style.transform = 
+                document.querySelector('.counter').style.transform === 'scale(1.1)' 
+                ? 'scale(1)' : 'scale(1.1)';
+        }, 1000);
+    </script>
+</body>
+</html>

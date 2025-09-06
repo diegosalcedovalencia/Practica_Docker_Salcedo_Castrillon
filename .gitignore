@@ -1,0 +1,75 @@
+# ==============================================================================
+# PROYECTO DOCKER IA - .gitignore
+# ==============================================================================
+
+# Datos de PostgreSQL (archivos binarios de base de datos)
+volumenes-ejemplo/postgres-data/
+**/postgres-data/
+
+# Archivos de configuración de Vagrant
+vagrant/.vagrant/
+**/.vagrant/
+
+# Archivos temporales de Jupyter
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de repositorios Git clonados (mantener solo el código fuente)
+ml-jupyter-python3/.git/
+
+# Archivos de logs y temporales de Docker
+*.log
+docker-compose.override.yml
+
+# Archivos de sistema Windows
+Thumbs.db
+*.exe
+*.msi
+*.cab
+
+# Archivos de sistema macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos de sistema Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Archivos de entornos virtuales de Python
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Archivos de configuración local
+.env
+.env.local
+
+# Archivos de datos temporales de pruebas
+test-volumen/
+volumenes-ejemplo/test-volumen/
+
+# Mantener estructura pero ignorar contenido de datos dinámicos
+volumenes-ejemplo/datos/*.csv
+!volumenes-ejemplo/datos/sample.csv
+volumenes-ejemplo/jupyter-datascience/notebooks/*sync*.py
+volumenes-ejemplo/jupyter-datascience/notebooks/*desde-contenedor*.txt
+
+# Archivos específicos de editores
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-*
+
+# Archivos de backup
+*.bak
+*.backup
+*.orig
